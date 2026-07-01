@@ -1,0 +1,91 @@
+html {
+    scroll-behavior: smooth;
+}
+
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Subir {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    z-index: 100;
+    transition: all 1s;
+}
+
+.Subir:hover {
+    background-color: #0056b3;
+}
+
+.Subir p {
+    margin: 0;
+    text-align: center;
+}
+
+.Hero {
+    width: 100%;
+    height: 300px;
+    background-image: url("../assets//img/portada1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #eef7ff;
+}
+
+header {
+    background-color:#4d869c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #7ab2b2;
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+    background-color: #cde8e5;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #4d869c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    bottom: 0;
+    width: 100%;
+}
